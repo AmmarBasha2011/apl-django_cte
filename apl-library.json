@@ -1,20 +1,20 @@
 {
-  "name": "django_cte",
-  "package": "django-cte",
-  "version": "1.0.0",
-  "title": "مكتبة django_cte — مكتبة django_cte للغة APL للغة APL",
-  "description": "مكتبة django_cte للغة APL. كلمات عربية للغة APL تلف حزمة django_cte.",
-  "entry": "django_cte_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-cte"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_cte"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_cte"
+ "name": "django_cte",
+ "package": "django-cte",
+ "version": "1.0.0",
+ "title": "مكتبة django_cte للغة APL",
+ "description": "مكتبة django_cte للغة APL. كلمات عربية للغة APL تلف حزمة django_cte.",
+ "entry": "django_cte_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-cte"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_cte"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_cte"
 }
