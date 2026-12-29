@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة django_cte للغة APL
 
 مكتبة django_cte للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_cte`.
